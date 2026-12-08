@@ -1,4 +1,4 @@
-# SCAU-PcdLab website
+# EvoEdge Lab website
 
 Lab homepage: https://scau-pcdlab.github.io/
 
