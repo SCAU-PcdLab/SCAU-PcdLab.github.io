@@ -1,0 +1,531 @@
+[
+  {
+    "id": "10-1109-tetci-2026-3675496",
+    "title": "A Schema-Guided Constrained Multi-Objective Optimization Evolutionary Algorithm for Multiple Uncrewed Aerial Vehicle Path Planning",
+    "authors": [
+      "Chaoda Peng",
+      "Guobing Dong",
+      "Shaojian Qiu",
+      "Fangqing Gu",
+      "Hai-Lin Liu"
+    ],
+    "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+    "abbr": "IEEE TETCI",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TETCI.2026.3675496",
+    "area": "systems",
+    "month": "",
+    "source": "A Schema-Guided Constrained Multi-Objective Optimization Evolutionary Algorithm for Multiple Uncrewed Aerial Vehicle Path Planning (TETCI 2026).bib"
+  },
+  {
+    "id": "10-1016-j-engappai-2026-115486",
+    "title": "An efficient constrained multi-objective evolutionary algorithm with a spatial discretization evaluation mechanism for unmanned aerial vehicle path planning",
+    "authors": [
+      "Zhiyuan Cai",
+      "Yueyue Liu",
+      "Chaoda Peng",
+      "Junyan Lin",
+      "Yueting Xu",
+      "Haoyu Luo"
+    ],
+    "venue": "Engineering Applications of Artificial Intelligence",
+    "abbr": "EAAI",
+    "year": 2026,
+    "link": "https://doi.org/10.1016/j.engappai.2026.115486",
+    "area": "systems",
+    "month": "Oct",
+    "source": "An Efficient Constrained Multi-Objective Evolutionary Algorithm with a Spatial Discretization Evaluation Mechanism for Unmanned Aerial Vehicle Path Planning (EAAI 2026).bib"
+  },
+  {
+    "id": "10-1109-tmc-2026-3697839",
+    "title": "Demand-Aware Multi-Area Multi-UAV Empowered Mobile Edge Computing: A Joint Energy and Delay Optimization",
+    "authors": [
+      "Chaoda Peng",
+      "Yanglin Chen",
+      "Xumin Huang",
+      "Zexiong Wu",
+      "Yueting Xu",
+      "Yuan Wu"
+    ],
+    "venue": "IEEE Transactions on Mobile Computing",
+    "abbr": "IEEE TMC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TMC.2026.3697839",
+    "area": "systems",
+    "month": "",
+    "source": "Demand-Aware Multi-Area Multi-UAV Empowered Mobile Edge Computing - A Joint Energy and Delay Optimization (TMC 2026).bib"
+  },
+  {
+    "id": "10-1109-tmc-2026-3679393",
+    "title": "Joint Latency and Charge Cost Minimization for Reliable Task Offloading in Dispersed Computing: A Multi-Objective Optimization Approach",
+    "authors": [
+      "Xumin Huang",
+      "Zexiong Wu",
+      "Chaoda Peng",
+      "Yuan Wu",
+      "Weifeng Zhong",
+      "Jiawen Kang",
+      "Shengli Xie"
+    ],
+    "venue": "IEEE Transactions on Mobile Computing",
+    "abbr": "IEEE TMC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TMC.2026.3679393",
+    "area": "systems",
+    "month": "",
+    "source": "Joint Latency and Charge Cost Minimization for Reliable Task Offloading in Dispersed Computing - A Multi-Objective Optimization Approach (TMC 2026).bib"
+  },
+  {
+    "id": "10-1109-tevc-2025-3584207",
+    "title": "Learning-Based Temporal Sequence of Constrained Handling Selection for Constrained Multi-Objective Evolutionary Optimization",
+    "authors": [
+      "Chaoda Peng",
+      "Siyuan Yan",
+      "Cankun Zhong",
+      "Qiong Huang",
+      "Chunguo Wu",
+      "Han Huang"
+    ],
+    "venue": "IEEE Transactions on Evolutionary Computation",
+    "abbr": "IEEE TEVC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TEVC.2025.3584207",
+    "area": "optimization",
+    "month": "",
+    "source": "Learning-Based Temporal Sequence of Constrained Handling Selection for Constrained Multi-Objective Evolutionary Optimization (TEVC 2026).bib"
+  },
+  {
+    "id": "10-1109-tevc-2026-3713137",
+    "title": "Microscale Searching-Based Dynamic Constrained Multi-Objective Optimization for Uncrewed Aerial Vehicle Path Planning in Unknown Environments",
+    "authors": [
+      "Qiqi Xie",
+      "Wenhua Qiu",
+      "Chaoda Peng",
+      "Qiong Huang",
+      "Peixi Zhuang",
+      "Han Huang"
+    ],
+    "venue": "IEEE Transactions on Evolutionary Computation",
+    "abbr": "IEEE TEVC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TEVC.2026.3713137",
+    "area": "systems",
+    "month": "",
+    "source": "Microscale Searching-Based Dynamic Constrained Multi-Objective Optimization for Uncrewed Aerial Vehicle Path Planning in Unknown Environments (TEVC 2026).bib"
+  },
+  {
+    "id": "10-1109-tevc-2026-3706679",
+    "title": "Microscale-Searching Constrained Evolutionary Optimization for Diversity-Distribution-Guided Image Augmentation",
+    "authors": [
+      "Yueting Xu",
+      "Han Huang",
+      "Chaoda Peng",
+      "Ning Wu",
+      "Yun Liang",
+      "Qiong Huang"
+    ],
+    "venue": "IEEE Transactions on Evolutionary Computation",
+    "abbr": "IEEE TEVC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TEVC.2026.3706679",
+    "area": "learning",
+    "month": "",
+    "source": "Microscale-Searching Constrained Evolutionary Optimization for Diversity-Distribution-Guided Image Augmentation (TEVC 2026).bib"
+  },
+  {
+    "id": "10-1016-j-swevo-2026-102562",
+    "title": "Prediction-based dynamic constrained multi-objective optimization via temporal–spatial response error suppression",
+    "authors": [
+      "Yuanjun Chen",
+      "Chaoda Peng",
+      "Sheng-Hao Wu",
+      "Chunguo Wu",
+      "Kay Chen Tan"
+    ],
+    "venue": "Swarm and Evolutionary Computation",
+    "abbr": "SWEVO",
+    "year": 2026,
+    "link": "https://doi.org/10.1016/j.swevo.2026.102562",
+    "area": "optimization",
+    "month": "",
+    "source": "Prediction-Based Dynamic Constrained Multi-Objective Optimization via Temporal–Spatial Response Error Suppression (SWEVO 2026).bib"
+  },
+  {
+    "id": "10-1109-tevc-2026-3678702",
+    "title": "Strategy Selection in Dynamic Constrained Multi-Objective Optimization via State-Augmented Deep Reinforcement Learning",
+    "authors": [
+      "Chaoda Peng",
+      "Juntao Zhang",
+      "Zhiyuan Cai",
+      "Yueting Xu",
+      "Qiong Huang",
+      "Han Huang"
+    ],
+    "venue": "IEEE Transactions on Evolutionary Computation",
+    "abbr": "IEEE TEVC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TEVC.2026.3678702",
+    "area": "optimization",
+    "month": "",
+    "source": "Strategy Selection in Dynamic Constrained Multi-Objective Optimization via State-Augmented Deep Reinforcement Learning (TEVC 2026).bib"
+  },
+  {
+    "id": "10-1109-tvt-2025-3604250",
+    "title": "Terrain-Aware UAV-Enabled Mobile Edge Computing in Urban Environments: A Constrained Multi-Objective Approach With Task-Adaptive Mechanism",
+    "authors": [
+      "Zexiong Wu",
+      "Qiqi Xie",
+      "Zhuoran Wang",
+      "Xumin Huang",
+      "Chaoda Peng",
+      "Yuan Wu"
+    ],
+    "venue": "IEEE Transactions on Vehicular Technology",
+    "abbr": "IEEE TVT",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TVT.2025.3604250",
+    "area": "systems",
+    "month": "",
+    "source": "Terrain-Aware UAV-Enabled Mobile Edge Computing in Urban Environments - A Constrained Multi-Objective Approach with Task-Adaptive Mechanism (TVT 2026).bib"
+  },
+  {
+    "id": "10-1109-twc-2026-3676831",
+    "title": "UAV-Enabled Multi-Source Data Fusion in Vehicular Networks: A Joint Optimization Approach for Reliability and Latency",
+    "authors": [
+      "Qiqi Xie",
+      "Zexiong Wu",
+      "Chaoda Peng",
+      "Xumin Huang",
+      "Yanglin Chen",
+      "Yuan Wu"
+    ],
+    "venue": "IEEE Transactions on Wireless Communications",
+    "abbr": "IEEE TWC",
+    "year": 2026,
+    "link": "https://doi.org/10.1109/TWC.2026.3676831",
+    "area": "systems",
+    "month": "",
+    "source": "UAV-Enabled Multi-Source Data Fusion in Vehicular Networks - A Joint Optimization Approach for Reliability and Latency (TWC 2026).bib"
+  },
+  {
+    "id": "10-12082-dqxxkx-2025-250350",
+    "title": "面向多无人机路径规划的多源启发式进化算法",
+    "authors": [
+      "张文晖",
+      "程诗奋",
+      "彭超达",
+      "陆锋"
+    ],
+    "venue": "地球信息科学学报",
+    "abbr": "JGIS",
+    "year": 2025,
+    "link": "https://doi.org/10.12082/dqxxkx.2025.250350",
+    "area": "systems",
+    "month": "",
+    "source": "面向多无人机路径规划的多源启发式进化算法 (JGIS 2025).bib"
+  },
+  {
+    "id": "10-1109-tevc-2023-3345470",
+    "title": "A Tractive Population-Assisted Dual-Population and Two-Phase Evolutionary Algorithm for Constrained Multiobjective Optimization",
+    "authors": [
+      "Shumin Xie",
+      "Kangshun Li",
+      "Wenxiang Wang",
+      "Hui Wang",
+      "Chaoda Peng",
+      "Hassan Jalil"
+    ],
+    "venue": "IEEE Transactions on Evolutionary Computation",
+    "abbr": "IEEE TEVC",
+    "year": 2025,
+    "link": "https://doi.org/10.1109/TEVC.2023.3345470",
+    "area": "optimization",
+    "month": "",
+    "source": "A Tractive Population-Assisted Dual-Population and Two-Phase Evolutionary Algorithm for Constrained Multiobjective Optimization (TEVC 2025).bib"
+  },
+  {
+    "id": "10-1109-cis69366-2025-11433920",
+    "title": "Deep Reinforcement Learning for Adaptive Epsilon Constraint Handling in Constrained Multi-Objective Optimization",
+    "authors": [
+      "Kejian Pang",
+      "Zhiyuan Cai",
+      "Qiqi Xie",
+      "Yanglin Chen",
+      "Haoyu Luo",
+      "Chaoda Peng"
+    ],
+    "venue": "2025 21st International Conference on Computational Intelligence and Security (CIS)",
+    "abbr": "CIS",
+    "year": 2025,
+    "link": "https://doi.org/10.1109/CIS69366.2025.11433920",
+    "area": "optimization",
+    "month": "",
+    "source": "Deep Reinforcement Learning for Adaptive Epsilon Constraint Handling in Constrained Multi-Objective Optimization (CIS 2025).bib"
+  },
+  {
+    "id": "10-1109-jiot-2024-3523947",
+    "title": "Dynamic Client Selection for Over-the-Air Federated Learning Network",
+    "authors": [
+      "Fang Shi",
+      "Weiwei Lin",
+      "Chaoda Peng",
+      "Cankun Zhong",
+      "Dong Wang",
+      "Mingyue Cheng"
+    ],
+    "venue": "IEEE Internet of Things Journal",
+    "abbr": "IEEE IoTJ",
+    "year": 2025,
+    "link": "https://doi.org/10.1109/JIOT.2024.3523947",
+    "area": "systems",
+    "month": "",
+    "source": "Dynamic Client Selection for Over-the-Air Federated Learning Network (IoTJ 2025).bib"
+  },
+  {
+    "id": "10-1109-iccc65529-2025-11148628",
+    "title": "Enhancing UAV Safety in Smart City Environments: A Dynamic Constrained Multi-Objective Evolutionary Algorithm",
+    "authors": [
+      "Junxi Gao",
+      "Yanglin Chen",
+      "Zhiyuan Cai",
+      "Caishi Huang",
+      "Chaoda Peng"
+    ],
+    "venue": "2025 IEEE/CIC International Conference on Communications in China (ICCC)",
+    "abbr": "ICCC",
+    "year": 2025,
+    "link": "https://doi.org/10.1109/ICCC65529.2025.11148628",
+    "area": "systems",
+    "month": "",
+    "source": "Enhancing UAV Safety in Smart City Environments - A Dynamic Constrained Multi-Objective Evolutionary Algorithm (ICCC 2025).bib"
+  },
+  {
+    "id": "10-1016-j-neunet-2025-107512",
+    "title": "Unsupervised feature selection with evolutionary sparsity",
+    "authors": [
+      "Shixuan Zhou",
+      "Yi Xiang",
+      "Han Huang",
+      "Pei Huang",
+      "Chaoda Peng",
+      "Xiaowei Yang",
+      "Peng Song"
+    ],
+    "venue": "Neural Networks",
+    "abbr": "NN",
+    "year": 2025,
+    "link": "https://doi.org/10.1016/j.neunet.2025.107512",
+    "area": "learning",
+    "month": "",
+    "source": "Unsupervised Feature Selection with Evolutionary Sparsity (NN 2025).bib"
+  },
+  {
+    "id": "10-1016-j-eswa-2023-121862",
+    "title": "A novel multi-objective evolutionary algorithm with a two-fold constraint-handling mechanism for multiple UAV path planning",
+    "authors": [
+      "Wenhui Zhang",
+      "Chaoda Peng",
+      "Yuan Yuan",
+      "Jinrong Cui",
+      "Long Qi"
+    ],
+    "venue": "Expert Systems with Applications",
+    "abbr": "ESWA",
+    "year": 2024,
+    "link": "https://doi.org/10.1016/j.eswa.2023.121862",
+    "area": "systems",
+    "month": "Mar",
+    "source": "A Novel Multi-Objective Evolutionary Algorithm with a Two-Fold Constraint-Handling Mechanism for Multiple UAV Path Planning (ESWA 2024).bib"
+  },
+  {
+    "id": "10-1109-cec60901-2024-10612096",
+    "title": "An Evolutionary Algorithm with Feasibility Tracking Strategy for Constrained Multi-Objective Optimization Problems",
+    "authors": [
+      "Lei Yang",
+      "Jinglin Tian",
+      "Jiale Cao",
+      "Kangshun Li",
+      "Chaoda Peng"
+    ],
+    "venue": "2024 IEEE Congress on Evolutionary Computation (CEC)",
+    "abbr": "CEC",
+    "year": 2024,
+    "link": "https://doi.org/10.1109/CEC60901.2024.10612096",
+    "area": "optimization",
+    "month": "",
+    "source": "An Evolutionary Algorithm with Feasibility Tracking Strategy for Constrained Multi-Objective Optimization Problems (CEC 2024).bib"
+  },
+  {
+    "id": "10-1109-tr-2024-3393415",
+    "title": "Code Multiview Hypergraph Representation Learning for Software Defect Prediction",
+    "authors": [
+      "Shaojian Qiu",
+      "Mengyang Huang",
+      "Yun Liang",
+      "Chaoda Peng",
+      "Yuan Yuan"
+    ],
+    "venue": "IEEE Transactions on Reliability",
+    "abbr": "IEEE TR",
+    "year": 2024,
+    "link": "https://doi.org/10.1109/TR.2024.3393415",
+    "area": "learning",
+    "month": "",
+    "source": "Code Multiview Hypergraph Representation Learning for Software Defect Prediction (TR 2024).bib"
+  },
+  {
+    "id": "10-1109-tits-2024-3395993",
+    "title": "Joint Energy and Completion Time Difference Minimization for UAV-Enabled Intelligent Transportation Systems: A Constrained Multi-Objective Optimization Approach",
+    "authors": [
+      "Chaoda Peng",
+      "Zexiong Wu",
+      "Xumin Huang",
+      "Yuan Wu",
+      "Jiawen Kang",
+      "Qiong Huang",
+      "Shengli Xie"
+    ],
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "abbr": "IEEE TITS",
+    "year": 2024,
+    "link": "https://doi.org/10.1109/TITS.2024.3395993",
+    "area": "systems",
+    "month": "",
+    "source": "Joint Energy and Completion Time Difference Minimization for UAV-Enabled Intelligent Transportation Systems - A Constrained Multi-Objective Optimization Approach (TITS 2024).bib"
+  },
+  {
+    "id": "10-3390-ani13233729",
+    "title": "DFCCNet: A Dense Flock of Chickens Counting Network Based on Density Map Regression",
+    "authors": [
+      "Jinze Lv",
+      "Jinfeng Wang",
+      "Chaoda Peng",
+      "Qiong Huang"
+    ],
+    "venue": "Animals",
+    "abbr": "Animals",
+    "year": 2023,
+    "link": "https://doi.org/10.3390/ani13233729",
+    "area": "learning",
+    "month": "",
+    "source": "DFCCNet - A Dense Flock of Chickens Counting Network Based on Density Map Regression (Animals 2023).bib"
+  },
+  {
+    "id": "10-1109-jiot-2023-3288379",
+    "title": "Joint Interdependent Task Scheduling and Energy Balancing for Multi-UAV-Enabled Aerial Edge Computing: A Multiobjective Optimization Approach",
+    "authors": [
+      "Xumin Huang",
+      "Chaoda Peng",
+      "Yuan Wu",
+      "Jiawen Kang",
+      "Weifeng Zhong",
+      "Dong In Kim",
+      "Long Qi"
+    ],
+    "venue": "IEEE Internet of Things Journal",
+    "abbr": "IEEE IoTJ",
+    "year": 2023,
+    "link": "https://doi.org/10.1109/JIOT.2023.3288379",
+    "area": "systems",
+    "month": "",
+    "source": "Joint Interdependent Task Scheduling and Energy Balancing for Multi-UAV-Enabled Aerial Edge Computing - A Multiobjective Optimization Approach (IoTJ 2023).bib"
+  },
+  {
+    "id": "10-1016-j-asoc-2022-108495",
+    "title": "A decomposition-based constrained multi-objective evolutionary algorithm with a local infeasibility utilization mechanism for UAV path planning",
+    "authors": [
+      "Chaoda Peng",
+      "Shaojian Qiu"
+    ],
+    "venue": "Applied Soft Computing",
+    "abbr": "ASOC",
+    "year": 2022,
+    "link": "https://doi.org/10.1016/j.asoc.2022.108495",
+    "area": "systems",
+    "month": "Mar",
+    "source": "A Decomposition-Based Constrained Multi-Objective Evolutionary Algorithm with a Local Infeasibility Utilization Mechanism for UAV Path Planning (ASOC 2022).bib"
+  },
+  {
+    "id": "10-1109-ccdc55256-2022-10033762",
+    "title": "A Decomposition-based Constrained Multi-objective Evolutionary Algorithm with An Infeasibility Utilization Mechanism for UAV Path Planning",
+    "authors": [
+      "Cai Zhang",
+      "Jinpeng Zhang",
+      "Lin Huang",
+      "Chaoda Peng"
+    ],
+    "venue": "2022 34th Chinese Control and Decision Conference (CCDC)",
+    "abbr": "CCDC",
+    "year": 2022,
+    "link": "https://doi.org/10.1109/CCDC55256.2022.10033762",
+    "area": "systems",
+    "month": "",
+    "source": "A Decomposition-Based Constrained Multi-Objective Evolutionary Algorithm with an Infeasibility Utilization Mechanism for UAV Path Planning (CCDC 2022).bib"
+  },
+  {
+    "id": "10-1016-j-knosys-2021-107933",
+    "title": "A two-phase framework of locating the reference point for decomposition-based constrained multi-objective evolutionary algorithms",
+    "authors": [
+      "Chaoda Peng",
+      "Hai-Lin Liu",
+      "Erik D. Goodman",
+      "Kay Chen Tan"
+    ],
+    "venue": "Knowledge-Based Systems",
+    "abbr": "KBS",
+    "year": 2022,
+    "link": "https://doi.org/10.1016/j.knosys.2021.107933",
+    "area": "optimization",
+    "month": "Mar",
+    "source": "A Two-Phase Framework of Locating the Reference Point for Decomposition-Based Constrained Multi-Objective Evolutionary Algorithms (KBS 2022).bib"
+  },
+  {
+    "id": "10-1109-lwc-2022-3149007",
+    "title": "Constrained Multi-Objective Optimization for UAV-Enabled Mobile Edge Computing: Offloading Optimization and Path Planning",
+    "authors": [
+      "Chaoda Peng",
+      "Xumin Huang",
+      "Yuan Wu",
+      "Jiawen Kang"
+    ],
+    "venue": "IEEE Wireless Communications Letters",
+    "abbr": "IEEE LWC",
+    "year": 2022,
+    "link": "https://doi.org/10.1109/LWC.2022.3149007",
+    "area": "systems",
+    "month": "",
+    "source": "Constrained Multi-Objective Optimization for UAV-Enabled Mobile Edge Computing - Offloading Optimization and Path Planning (LWC 2022).bib"
+  },
+  {
+    "id": "10-1007-978-3-030-94182-6-22",
+    "title": "Pneumonia Detection Algorithm Based on Improved YOLOv3",
+    "authors": [
+      "Hailong Liu",
+      "Jinrong Cui",
+      "Chaoda Peng"
+    ],
+    "venue": "IoT and Big Data Technologies for Health Care",
+    "abbr": "IoTCare",
+    "year": 2022,
+    "link": "https://doi.org/10.1007/978-3-030-94182-6_22",
+    "area": "learning",
+    "month": "",
+    "source": "Pneumonia Detection Algorithm Based on Improved YOLOv3 (IoTCare 2022).bib"
+  },
+  {
+    "id": "10-1109-tcyb-2020-2998038",
+    "title": "A Cooperative Evolutionary Framework Based on an Improved Version of Directed Weight Vectors for Constrained Multiobjective Optimization With Deceptive Constraints",
+    "authors": [
+      "Chaoda Peng",
+      "Hai-Lin Liu",
+      "Erik D. Goodman"
+    ],
+    "venue": "IEEE Transactions on Cybernetics",
+    "abbr": "IEEE TCYB",
+    "year": 2021,
+    "link": "https://doi.org/10.1109/TCYB.2020.2998038",
+    "area": "optimization",
+    "month": "",
+    "source": "A Cooperative Evolutionary Framework Based on an Improved Version of Directed Weight Vectors for Constrained Multiobjective Optimization with Deceptive Constraints (TCYB 2021).bib"
+  }
+]
